@@ -1,4 +1,6 @@
 import { Link } from 'react-router-dom';
+import AudienceSwitcher from '../components/AudienceSwitcher.jsx';
+import BrandPillars from '../components/BrandPillars.jsx';
 import PageKicker from '../components/PageKicker.jsx';
 import Reveal from '../components/Reveal.jsx';
 
@@ -36,6 +38,8 @@ export default function About() {
           </Reveal>
         ))}
       </div>
+      <BrandPillars />
+      <AudienceSwitcher />
       <div className="about-story-grid">
         <Reveal className="about-story-copy">
           <span className="story-label">A MORE HUMAN WAY TO LEARN</span>

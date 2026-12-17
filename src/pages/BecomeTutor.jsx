@@ -1,6 +1,8 @@
 import EnquiryForm from '../components/EnquiryForm.jsx';
+import { Link } from 'react-router-dom';
 import PageKicker from '../components/PageKicker.jsx';
 import Reveal from '../components/Reveal.jsx';
+import { learningTracks } from '../data/learningTracks.js';
 
 const fields = [
   { name: 'name', label: 'Your name', required: true, placeholder: 'Full name', autoComplete: 'name' },
@@ -8,6 +10,7 @@ const fields = [
   { name: 'email', label: 'Email', type: 'email', required: true, placeholder: 'you@example.com', autoComplete: 'email' },
   { name: 'qualification', label: 'Qualification', required: true, placeholder: 'Your qualification' },
   { name: 'subjects', label: 'Subjects / skills', required: true, placeholder: 'What do you teach?' },
+  { name: 'learnerLevels', label: 'Learner levels you’re comfortable teaching', required: false, placeholder: 'e.g. Class 5–8, senior school' },
   { name: 'experience', label: 'Experience', required: true, placeholder: 'e.g. 3 years' },
   { name: 'location', label: 'Preferred location', required: true, placeholder: 'e.g. Bhubaneswar' },
   { name: 'mode', label: 'Teaching mode', type: 'select', required: true, options: ['At home', 'Online', 'Open to either'] },
@@ -46,6 +49,22 @@ export default function BecomeTutor() {
           </div>
           <p className="tutor-process-note">The introduction form is a preview and does not send or store your details yet. Opportunities and next steps must be confirmed by First Bench.</p>
         </div>
+        <section className="tutor-track-section" aria-labelledby="tutor-track-title">
+          <div className="tutor-track-heading">
+            <div><span className="story-label">TOPICS TO INCLUDE IN YOUR INTRODUCTION</span><h2 id="tutor-track-title">What would you like to teach?</h2></div>
+            <p>These proposed learning tracks can help you describe your subjects, learner levels or interests. They are not confirmed openings.</p>
+          </div>
+          <div className="tutor-track-grid">
+            {learningTracks.map((track) => (
+              <article className="tutor-track-card animated-card" key={track.name}>
+                <span>{track.category}</span>
+                <h3>{track.name}</h3>
+                <p>{track.stage}</p>
+              </article>
+            ))}
+          </div>
+          <Link className="inline-link" to="/programs">See the full proposed track list <span aria-hidden="true">→</span></Link>
+        </section>
       </div>
     </section>
   );

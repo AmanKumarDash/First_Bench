@@ -14,10 +14,10 @@ import Programs from './pages/Programs.jsx';
 import Services from './pages/Services.jsx';
 
 const pageMeta = {
-  '/': ['First Bench | Learn Today. Lead Tomorrow.', 'Find thoughtful home tuition or explore teaching opportunities with First Bench in Bhubaneswar.'],
+  '/': ['First Bench | Learning Support for Students & Tutors', 'Explore First Bench learning tracks, share your tutoring goals or introduce yourself as an educator in Bhubaneswar.'],
   '/about': ['About First Bench | Our approach to learning', 'Learn about First Bench and our personal, thoughtful approach to learning support.'],
   '/services': ['Educational Services | First Bench', 'Explore home tuition, educator opportunities and simple teaching-fee statements from First Bench.'],
-  '/programs': ['Learning Programs | First Bench', 'Explore illustrative learning support options from First Bench in Bhubaneswar.'],
+  '/programs': ['Learning Programs | First Bench', 'Explore proposed First Bench learning tracks for school learning, exam preparation and skills or interests.'],
   '/find-tutor': ['Find a Tutor | First Bench', 'Tell First Bench what kind of learning support your student is looking for.'],
   '/become-tutor': ['Become a Tutor | First Bench', 'Introduce yourself to First Bench and share the subjects you teach.'],
   '/billing': ['Teaching Fee Calculator | First Bench', 'Calculate, preview, download and print a teaching-fee statement using the First Bench billing tool.'],

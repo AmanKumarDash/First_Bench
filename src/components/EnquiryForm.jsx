@@ -12,7 +12,7 @@ function FormField({ field, formId }) {
     return (
       <label className={field.wide ? 'form-wide' : undefined} htmlFor={id}>
         {label}
-        <select id={id} name={field.name} required={field.required} defaultValue="">
+        <select id={id} name={field.name} required={field.required} defaultValue={field.defaultValue || ''}>
           <option value="">Choose one</option>
           {field.options.map((option) => <option key={option}>{option}</option>)}
         </select>
